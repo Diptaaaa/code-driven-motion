@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bakmi Contoh</title>
+<style>
+:root{--yellow:#ffd95a;--blue:#1d3e9e;--ink:#1b2a5c;--red:#c8203a;--pink:#f6afc1;--cream:#fff6e6;--paper:#fcfcf8;
+--disp:"Bahnschrift","DIN Alternate",sans-serif;--text:"Segoe UI Variable Text","Segoe UI",sans-serif;
+--waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%23000' stroke-width='2.2'%3E%3Ccircle cx='40' cy='40' r='38'/%3E%3Ccircle cx='40' cy='40' r='27'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--text);color:var(--ink);background:var(--paper);font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--disp);font-weight:700;font-stretch:75%;text-transform:uppercase;line-height:.94;text-wrap:balance}
+h2{font-size:86px}
+.sec{position:relative;width:100%}
+.in{position:relative;width:1440px;height:100%;margin:0 auto}
+.abs{position:absolute}
+.pat::before{content:"";position:absolute;inset:0;background:var(--waves);opacity:.05;pointer-events:none}
+
+/* hero */
+#hero{height:900px;background:var(--yellow);overflow:hidden}
+#hero .disc{left:782px;top:212px;width:860px;height:860px;border-radius:50%;background:var(--blue)}
+nav{position:absolute;left:200px;right:170px;top:40px;height:64px;display:flex;align-items:center;gap:16px}
+nav .mk{height:60px}
+nav b{font:700 32px/1 var(--disp);font-stretch:75%;letter-spacing:.03em;text-transform:uppercase}
+nav a{color:inherit;text-decoration:none;font-weight:600;font-size:18px}
+nav .links{margin-left:auto;display:flex;gap:40px}
+h1{font-size:112px;left:197px;top:256px;line-height:.92;letter-spacing:-.01em}
+#hero p{left:200px;top:520px;width:480px;font-size:23px;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:68px;padding:0 38px;border-radius:34px;background:var(--ink);color:var(--cream);font-weight:700;font-size:21px;text-decoration:none;white-space:nowrap}
+.tile{width:32px;height:32px;border-radius:8px;display:grid;place-items:center}
+.tile img{width:21px}
+.chip{display:inline-flex;align-items:center;height:60px;padding:0 28px;border-radius:30px;background:#fff;color:var(--ink);font-weight:700;font-size:21px;white-space:nowrap;box-shadow:0 8px 22px rgba(26,33,51,.16)}
+.chip.r{background:var(--red);color:#fff}.chip.p{background:var(--pink)}.chip.n{background:var(--ink);color:var(--cream)}
+#bowl{left:752px;top:170px;width:650px}
+
+/* broth */
+#broth{height:1000px;background:var(--paper)}
+#broth h2{left:0;right:0;top:74px;text-align:center;font-size:74px}
+.ph{overflow:hidden;border-radius:24px;box-shadow:0 14px 34px rgba(26,33,51,.16)}
+.ph img{width:100%;height:100%;object-fit:cover}
+#broth p{font-size:23px;line-height:1.5}
+
+/* menu */
+#menu{height:1060px;background:var(--pink)}
+#menu h2{left:0;right:0;top:78px;text-align:center;font-size:80px}
+.card{width:292px;height:346px;white-space:nowrap;background:#fff;border-radius:24px;box-shadow:0 10px 26px rgba(26,33,51,.1);text-align:center;padding-top:26px}
+.card img{width:250px;height:222px;object-fit:contain;margin:0 auto 16px}
+.card h3{font-size:31px}
+
+/* room */
+#room{height:900px;background:var(--blue);color:var(--cream)}
+#room h2{left:0;right:0;top:66px;text-align:center}
+
+/* feature */
+#best{height:1000px;background:var(--red);color:var(--cream)}
+#best h2{left:0;right:0;top:92px;text-align:center}
+#feat{left:170px;top:300px;width:1100px;height:540px;background:#fff;border-radius:32px;color:var(--ink);box-shadow:0 14px 40px rgba(0,0,0,.25)}
+#feat img{position:absolute;left:48px;top:62px;width:450px}
+#feat h3{position:absolute;left:562px;top:104px;font-size:76px;width:520px}
+#feat p{position:absolute;left:564px;top:278px;width:460px;font-size:24px;line-height:1.5}
+#feat span{position:absolute;left:564px;top:412px}
+
+/* outlets */
+#outlets{height:820px;background:var(--paper)}
+#outlets h2{left:100px;top:96px;width:560px}
+#outlets ul{position:absolute;left:100px;top:330px;width:520px;padding:0;list-style:none;columns:2;column-gap:40px;font-weight:600;font-size:23px;line-height:1.95}
+#outlets small{position:absolute;left:100px;top:660px;font-size:18px}
+
+/* footer */
+#foot{height:870px;background:var(--yellow);overflow:hidden}
+#foot h2{left:0;right:0;top:64px;text-align:center;font-size:140px}
+#foot .art{left:445px;bottom:-60px;width:550px}
+
+@media (max-width:1439px){body{zoom:calc(100vw / 1440px)}}
+/* capture helpers used by capture.py */
+html.flat [data-layer]{visibility:hidden!important}
+html.flat [data-layer] *{visibility:hidden!important}
+html.solo,html.solo body{background:transparent!important}
+html.solo *,html.solo *::before{visibility:hidden!important}
+html.solo .on,html.solo .on *{visibility:visible!important}
+html.solo .on,html.solo .on *{box-shadow:none!important}
+</style>
+</head>
+<body>
+<header class="sec pat" id="hero"><div class="in">
+  <div class="abs disc"></div>
+  <nav><img class="mk" src="../../art/hasil/tanda.svg" alt=""><b>Bakmi Contoh</b>
+    <div class="links"><a href="#broth">Kuah</a><a href="#menu">Menu</a><a href="#room">Suasana</a><a href="#outlets">Outlet</a></div></nav>
+  <h1 class="abs">Hangatnya<br>sampai sini</h1>
+  <p class="abs">Mie ditarik pagi ini, kuah dimasak pelan, dan kursi kosong selalu ada untuk yang baru pulang.</p>
+  <img class="abs" id="bowl" data-layer="bowl" src="../../art/hasil/bakmi-spesial.svg" alt="Semangkuk bakmi kuah spesial">
+  <a class="btn abs" style="left:200px;top:690px" data-layer="btn" href="#menu">Lihat menu</a>
+  <span class="tile abs" style="left:418px;top:708px;background:#fff" data-layer="tile0"><img src="../../art/hasil/tanda.svg" alt=""></span>
+  <span class="tile abs" style="left:462px;top:708px;background:#1d3e9e" data-layer="tile1"><img src="../../art/hasil/tanda-krem.svg" alt=""></span>
+  <span class="tile abs" style="left:506px;top:708px;background:#ffd95a" data-layer="tile2"><img src="../../art/hasil/tanda.svg" alt=""></span>
+  <span class="tile abs" style="left:550px;top:708px;background:#1b2a5c" data-layer="tile3"><img src="../../art/hasil/tanda-krem.svg" alt=""></span>
+  <span class="chip abs" style="left:712px;top:590px" data-layer="chip_a">Buka tiap hari</span>
+  <span class="chip p abs" style="left:1200px;top:690px" data-layer="chip_b">18 outlet</span>
+  <span class="chip abs" style="left:800px;top:772px" data-layer="chip_c">Mie segar tiap pagi</span>
+</div></header>
+
+<section class="sec" id="broth"><div class="in">
+  <h2 class="abs">Kuahnya pelan, mienya cepat</h2>
+  <div class="ph abs" style="left:100px;top:236px;width:640px;height:500px" data-layer="photo_a"><img src="../../art/hasil/bakmi-konter.svg" style="object-position:50% 38%" alt="Dapur terbuka dengan dua panci kuah"></div>
+  <div class="ph abs" style="left:820px;top:236px;width:520px;height:575px" data-layer="photo_b"><img src="../../art/hasil/meja-atas.svg" alt="Empat mangkuk bakmi di meja"></div>
+  <span class="chip r abs" style="left:56px;top:664px" data-layer="chip_d">Kaldu ayam</span>
+  <span class="chip n abs" style="left:666px;top:300px" data-layer="chip_e">Kaldu jamur</span>
+  <span class="chip r abs" style="left:1210px;top:730px" data-layer="chip_f">Kaldu wijen</span>
+  <p class="abs" style="left:100px;top:790px;width:640px">Kaldu ditunggui sejak subuh. Mienya baru masuk air saat kamu duduk, jadi selalu kenyal waktu sampai di meja.</p>
+</div></section>
+
+<section class="sec" id="menu"><div class="in">
+  <h2 class="abs">Lebih dari 60 pilihan menu</h2>
+  <div class="card abs" style="left:100px;top:232px" data-layer="m0"><img src="../../art/hasil/bakmi-spesial.svg" alt=""><h3>Kuah Spesial</h3></div>
+  <div class="card abs" style="left:416px;top:232px" data-layer="m1"><img src="../../art/hasil/mie-pedas-kuah.svg" alt=""><h3>Mie Pedas Kuah</h3></div>
+  <div class="card abs" style="left:732px;top:232px" data-layer="m2"><img src="../../art/hasil/bakmi-putih.svg" alt=""><h3>Kaldu Putih</h3></div>
+  <div class="card abs" style="left:1048px;top:232px" data-layer="m3"><img src="../../art/hasil/mie-kuah-rempah.svg" alt=""><h3>Mie Rempah</h3></div>
+  <div class="card abs" style="left:100px;top:602px" data-layer="m4"><img src="../../art/hasil/bakmi-wijen.svg" alt=""><h3>Kuah Wijen</h3></div>
+  <div class="card abs" style="left:416px;top:602px" data-layer="m5"><img src="../../art/hasil/pangsit-pedas.svg" alt=""><h3>Pangsit Pedas</h3></div>
+  <div class="card abs" style="left:732px;top:602px" data-layer="m6"><img src="../../art/hasil/nasi-telur-kecap.svg" alt=""><h3>Nasi Telur Kecap</h3></div>
+  <div class="card abs" style="left:1048px;top:602px" data-layer="m7"><img src="../../art/hasil/mie-goreng-cabai.svg" alt=""><h3>Mie Goreng Cabai</h3></div>
+</div></section>
+
+<section class="sec pat" id="room"><div class="in">
+  <h2 class="abs">Bisa lesehan,<br>bisa ramai-ramai</h2>
+  <div class="ph abs" style="left:100px;top:330px;width:600px;height:464px" data-layer="r0"><img src="../../art/hasil/bakmi-lesehan.svg" alt="Area lesehan"></div>
+  <div class="ph abs" style="left:730px;top:330px;width:610px;height:217px" data-layer="r1"><img src="../../art/hasil/bakmi-ruang.svg" alt="Ruang makan"></div>
+  <div class="ph abs" style="left:730px;top:577px;width:610px;height:217px" data-layer="r2"><img src="../../art/hasil/kedai-ruang.svg" style="object-position:50% 12%" alt="Ruang makan kedai"></div>
+</div></section>
+
+<section class="sec" id="best"><div class="in">
+  <h2 class="abs">Yang paling dicari</h2>
+  <div class="abs" id="feat" data-layer="feature"><img src="../../art/hasil/produk.svg" alt="Bakmi udang komplet"><h3>Bakmi Udang<br>Komplet</h3>
+    <p>Dua udang goreng, dua ayam gulung, dan telur setengah matang di atas mie kuah.</p><span class="chip r">Porsi lapar sekali</span></div>
+</div></section>
+
+<section class="sec" id="outlets"><div class="in">
+  <h2 class="abs">18 outlet di 12 kota</h2>
+  <ul><li>Bandung</li><li>Banyuwangi</li><li>Bogor</li><li>Bojonegoro</li><li>Cirebon</li><li>Kudus</li><li>Probolinggo</li><li>Purwokerto</li><li>Semarang</li><li>Serang</li><li>Surabaya</li><li>Yogyakarta</li></ul>
+  <small>Semua outlet di halaman ini fiktif.</small>
+  <div class="ph abs" style="left:720px;top:96px;width:620px;height:349px" data-layer="o0"><img src="../../art/hasil/bakmi-depan.svg" alt="Tampak depan Bakmi Contoh"></div>
+  <div class="ph abs" style="left:720px;top:475px;width:620px;height:270px" data-layer="o1"><img src="../../art/hasil/kedai-depan.svg" alt="Tampak depan Kedai Contoh saat malam"></div>
+</div></section>
+
+<footer class="sec pat" id="foot"><div class="in">
+  <h2 class="abs">Semangkuk dulu</h2>
+  <img class="abs art" src="../../art/hasil/maskot.svg" alt="Maskot pangsit sedang makan mie">
+</div></footer>
+</body>
+</html>

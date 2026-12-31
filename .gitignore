@@ -1,0 +1,8 @@
+# Hasil render dan potongan halaman, bisa dibuat ulang dengan buat.py
+keluaran/
+flyover/film/cap/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
