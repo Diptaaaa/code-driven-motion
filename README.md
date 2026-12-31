@@ -13,9 +13,9 @@ Dua film promosi restoran yang tidak pernah menyentuh video editor. Setiap mangk
 ## Showreel, 40 detik
 
 <p align="center">
-  <a href="video/showreel.mp4"><img src="docs/showreel.webp" width="100%" alt="Cuplikan showreel: tetes kuah, jam yang terisi kuah, mie yang menganyam huruf, deretan mangkuk, dan partikel yang menjadi semangkuk bakmi"></a>
+  <a href="video/showreel.mp4?raw=true"><img src="docs/showreel.webp" width="100%" alt="Cuplikan showreel: tetes kuah, jam yang terisi kuah, mie yang menganyam huruf, deretan mangkuk, dan partikel yang menjadi semangkuk bakmi"></a>
 </p>
-<p align="center"><sub><b><a href="video/showreel.mp4">Tonton lengkap dengan musiknya</a></b></sub></p>
+<p align="center"><sub><b><a href="video/showreel.mp4?raw=true">Unduh film lengkap dengan musiknya (9 MB)</a></b></sub></p>
 
 Satu tetes kuah berubah menjadi semangkuk bakmi lewat sebelas adegan. Beberapa bagian yang paling seru dibuat:
 
@@ -27,9 +27,9 @@ Satu tetes kuah berubah menjadi semangkuk bakmi lewat sebelas adegan. Beberapa b
 ## Flyover, 14,5 detik
 
 <p align="center">
-  <a href="video/flyover.mp4"><img src="docs/flyover.webp" width="80%" alt="Cuplikan flyover: kamera melayang miring di atas halaman web, kartu dan foto ikut terangkat"></a>
+  <a href="video/flyover.mp4?raw=true"><img src="docs/flyover.webp" width="80%" alt="Cuplikan flyover: kamera melayang miring di atas halaman web, kartu dan foto ikut terangkat"></a>
 </p>
-<p align="center"><sub><b><a href="video/flyover.mp4">Tonton lengkap dengan musiknya</a></b></sub></p>
+<p align="center"><sub><b><a href="video/flyover.mp4?raw=true">Unduh film lengkap dengan musiknya (2 MB)</a></b></sub></p>
 
 [Halaman web biasa](flyover/site/index.html) difilmkan seperti pemandangan dari udara. Kartu, foto, dan label dipotong otomatis dari halamannya, lalu diberi ketinggian, kemiringan, dan bayangan sendiri. Fokus kamera mengikuti apa pun yang lewat di tengah layar, jadi bagian dekat dan jauh ikut buram seperti di lensa sungguhan.
 
@@ -40,7 +40,7 @@ Isi halamannya diganti? Jalankan ulang, dan filmnya ikut berubah.
 Kuncinya satu: setiap frame adalah fungsi dari waktu. Tidak ada timer dan tidak ada animasi yang "sedang berjalan", hanya `seek(t)`.
 
 ```js
-seek(21.3)   // selalu menghasilkan gambar yang sama persis di detik 21,3
+seek(21.3)   // selalu gambar yang sama persis
 ```
 
 Karena itu filmnya bisa dirender dalam potongan terpisah, dan motion blur cukup dibuat dengan menghitung beberapa titik waktu lalu merata-ratakannya.
